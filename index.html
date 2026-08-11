@@ -442,6 +442,200 @@ readmes/flowcharts/<span class="str">codemap.json</span>
   </p>
 </section>
 
+<!-- ═══════════ FLOWCHARTS ═══════════ -->
+<section id="flowcharts">
+  <h2><span class="num">8</span> Flowchart Library</h2>
+  <p>32 architecture diagrams — click any card to view the interactive SVG with clickable code links and tooltips.</p>
+
+  <h3 style="color:#f85149; font-size:18px; margin:32px 0 16px; border-bottom:1px solid #30363d; padding-bottom:8px;">Core Transactions <span style="color:#484f58; font-size:13px;">(7)</span></h3>
+  <div class="features">
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-master-flow.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#f85149'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Master Flow <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">5 nodes</span></h3>
+      <p>Complete transaction lifecycle — proposals through fulfillment and GL posting</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-master-flow</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-big4-transactions.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#f85149'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Big 4 Transactions <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">16 nodes</span></h3>
+      <p>Proposals, orders, invoices, purchases — the four transaction types and their relationships</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-big4-transactions</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-order-to-invoice.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#f85149'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Order to Invoice <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">3 nodes</span></h3>
+      <p>The fulfillment pipeline — order lines become invoice lines, pending records move inventory</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-order-to-invoice</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-inventory-buckets.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#f85149'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Inventory Buckets <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">16 nodes</span></h3>
+      <p>How quantity flows: on_hand, allocated, available, on_so, on_po, on_wo, on_in, on_r</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-inventory-buckets</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-pending-records.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#f85149'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Pending Records</h3>
+      <p>The central hub — every inventory change flows through Pending before updating Item</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-pending-records</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-payment-gl.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#f85149'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Payment &amp; GL <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">1 node</span></h3>
+      <p>Cash application, journal entries, AR/AP posting</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-payment-gl</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-po-so-bundle.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#f85149'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>PO/SO Bundle</h3>
+      <p>Purchase order and sales order bundling flow</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-po-so-bundle</div>
+    </a>
+  </div>
+
+  <h3 style="color:#3fb950; font-size:18px; margin:32px 0 16px; border-bottom:1px solid #30363d; padding-bottom:8px;">Products &amp; Serial <span style="color:#484f58; font-size:13px;">(3)</span></h3>
+  <div class="features">
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-products-item-support.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#3fb950'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Products &amp; Items <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">2 nodes</span></h3>
+      <p>Item model, quantity JSON, inventory layers, costing</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-products-item-support</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-serial-tracking.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#3fb950'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Serial Tracking <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">7 nodes</span></h3>
+      <p>Serial number lifecycle — assignment, transfer, warranty, return</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-serial-tracking</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-serial-actions.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#3fb950'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Serial Actions <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">1 node</span></h3>
+      <p>Serial-specific actions and audit trail</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-serial-actions</div>
+    </a>
+  </div>
+
+  <h3 style="color:#58a6ff; font-size:18px; margin:32px 0 16px; border-bottom:1px solid #30363d; padding-bottom:8px;">Contacts &amp; Sales <span style="color:#484f58; font-size:13px;">(3)</span></h3>
+  <div class="features">
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-contact.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#58a6ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Contacts <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">2 nodes</span></h3>
+      <p>Central identity — customers, vendors, employees, prospects</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-contact</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-customer-centered-sales.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#58a6ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Customer-Centered Sales <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">5 nodes</span></h3>
+      <p>Sales flow from customer perspective — proposals, orders, fulfillment</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-customer-centered-sales</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-signin-register.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#58a6ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Sign-in &amp; Register</h3>
+      <p>Authentication flow — registration, login, password reset</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-signin-register</div>
+    </a>
+  </div>
+
+  <h3 style="color:#d2a8ff; font-size:18px; margin:32px 0 16px; border-bottom:1px solid #30363d; padding-bottom:8px;">Connections <span style="color:#484f58; font-size:13px;">(10)</span></h3>
+  <div class="features">
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-conn-accounting.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#d2a8ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Accounting</h3>
+      <p>GL export, journal sync, chart of accounts mapping</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-conn-accounting</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-conn-banking.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#d2a8ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Banking <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">1 node</span></h3>
+      <p>Bank feeds, reconciliation, payment processing</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-conn-banking</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-conn-calendar.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#d2a8ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Calendar</h3>
+      <p>Event scheduling, appointment sync</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-conn-calendar</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-conn-communication.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#d2a8ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Communication</h3>
+      <p>Email, SMS, notification dispatch</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-conn-communication</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-conn-deploy.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#d2a8ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Deployment</h3>
+      <p>CI/CD, code deploy, environment management</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-conn-deploy</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-conn-identity.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#d2a8ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Identity</h3>
+      <p>SSO, OAuth, CarryOn identity integration</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-conn-identity</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-conn-internal.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#d2a8ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Internal</h3>
+      <p>Inter-database sync, WC_HQ coordination</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-conn-internal</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-conn-payment.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#d2a8ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Payment <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">1 node</span></h3>
+      <p>Payment gateway integration — Stripe, Square, etc.</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-conn-payment</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-conn-shipping.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#d2a8ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Shipping <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">2 nodes</span></h3>
+      <p>Carrier integration — rates, labels, tracking</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-conn-shipping</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-conn-tax.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#d2a8ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Tax <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">1 node</span></h3>
+      <p>Tax engine integration — jurisdiction, rates, exemptions</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-conn-tax</div>
+    </a>
+  </div>
+
+  <h3 style="color:#ffa657; font-size:18px; margin:32px 0 16px; border-bottom:1px solid #30363d; padding-bottom:8px;">Projects &amp; QA <span style="color:#484f58; font-size:13px;">(4)</span></h3>
+  <div class="features">
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-project.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#ffa657'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Projects <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">7 nodes</span></h3>
+      <p>Project management — actions, documents, assigned contacts</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-project</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-action.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#ffa657'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Actions <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">2 nodes</span></h3>
+      <p>Action tracking — tasks, approvals, escalation</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-action</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-qa-entity.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#ffa657'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>QA Entity <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">3 nodes</span></h3>
+      <p>Quality assurance — inspection, compliance, certification</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-qa-entity</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-refs-linkage.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#ffa657'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Refs &amp; Linkage <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">3 nodes</span></h3>
+      <p>Cross-record references, shared line data, specs</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-refs-linkage</div>
+    </a>
+  </div>
+
+  <h3 style="color:#79c0ff; font-size:18px; margin:32px 0 16px; border-bottom:1px solid #30363d; padding-bottom:8px;">Data &amp; Infrastructure <span style="color:#484f58; font-size:13px;">(5)</span></h3>
+  <div class="features">
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-data-conversion-pipeline.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#79c0ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Data Conversion <span style="float:right; background:#1f6feb; color:#fff; border-radius:10px; padding:1px 8px; font-size:11px;">1 node</span></h3>
+      <p>CSV/Excel import — Alice maps columns, multi-pass, bundle output</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-data-conversion-pipeline</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-document-library.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#79c0ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Document Library</h3>
+      <p>File management, versioning, access control</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-document-library</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-exchange-rates.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#79c0ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Exchange Rates</h3>
+      <p>Multi-currency support — rate sources, conversion, history</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-exchange-rates</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-request-security.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#79c0ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Request Security</h3>
+      <p>Request pipeline — authentication, RBAC, query scoping</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-request-security</div>
+    </a>
+    <a href="https://webclerk.com/wc-works/flowcharts/wc3-celery-pipeline.enriched.svg" class="feature" style="text-decoration:none; transition:border-color 0.2s;" onmouseover="this.style.borderColor='#79c0ff'" onmouseout="this.style.borderColor='#30363d'">
+      <h3>Celery Pipeline</h3>
+      <p>Background task processing — workers, beat scheduling, retry</p>
+      <div style="margin-top:10px; font-family:monospace; font-size:11px; color:#484f58;">wc3-celery-pipeline</div>
+    </a>
+  </div>
+
+  <p style="margin-top:24px; text-align:center;">
+    <a href="https://webclerk.com/wc-works/" style="color:#58a6ff;">View all flowcharts at webclerk.com/wc-works/ &rarr;</a>
+  </p>
+</section>
+
 </div>
 
 <!-- ═══════════ FOOTER ═══════════ -->
