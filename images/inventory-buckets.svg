@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 796 576" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;">
+    <g transform="matrix(0.506576,0,0,1.02486,10.942,553.658)">
+        <rect x="-21.6" y="-540.23" width="1570.54" height="561.83" style="fill:white;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,205.949,48.606)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:28px;">WC3 — Inventory Bucket Flow</text>
+    </g>
+    <g transform="matrix(1,0,0,1,202.709,82.2466)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:28px;">available = on_hand - allocated</text>
+    </g>
+    <g transform="matrix(1,0,0,1,-237.826,541.715)">
+        <rect x="543.39" y="-442.84" width="105.6" height="52.08" style="fill:rgb(232,218,239);stroke:black;stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,318.896,122.915)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">Proposal</text>
+    </g>
+    <g transform="matrix(1,0,0,1,316.133,143.915)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">(forecast)</text>
+    </g>
+    <g transform="matrix(1,0,0,1,-237.826,541.715)">
+        <ellipse cx="918.3" cy="-416.8" rx="74.67" ry="36.83" style="fill:rgb(215,189,226);stroke:black;stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,641.587,118.123)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">qty</text>
+        <g transform="matrix(1,0,0,1,25.205,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_p</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,638.243,143.915)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">(forecast)</text>
+    </g>
+    <g transform="matrix(1,0,0,1,455.696,123.631)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">qty×prob</text>
+    </g>
+    <g transform="matrix(1,0,0,1,-237.826,541.715)">
+        <rect x="524.64" y="-365.84" width="143.1" height="52.08" style="fill:rgb(252,243,207);stroke:black;stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,332.802,199.915)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">Order</text>
+    </g>
+    <g transform="matrix(1,0,0,1,297.251,220.915)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">(commitment)</text>
+    </g>
+    <g transform="matrix(1,0,0,1,455.451,174.884)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">-qty</text>
+        <g transform="matrix(1,0,0,1,31.865,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_p</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,-237.826,541.715)">
+        <ellipse cx="918.3" cy="-320.8" rx="89.52" ry="36.83" style="fill:rgb(249,231,159);stroke:black;stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,638.829,215.74)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">qty</text>
+        <g transform="matrix(1,0,0,1,25.205,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_so</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,627.691,239.915)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">(committed)</text>
+    </g>
+    <g transform="matrix(1,0,0,1,-237.826,541.715)">
+        <rect x="538.14" y="-285.84" width="116.1" height="52.08" style="fill:rgb(245,215,97);stroke:black;stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,326.679,279.915)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">Invoice</text>
+    </g>
+    <g transform="matrix(1,0,0,1,311.128,300.915)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">(shipment)</text>
+    </g>
+    <g transform="matrix(1,0,0,1,-237.826,541.715)">
+        <ellipse cx="918.3" cy="-224.8" rx="76.79" ry="36.83" style="fill:rgb(249,219,101);stroke:black;stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,640.542,309.915)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">qty</text>
+        <g transform="matrix(1,0,0,1,25.205,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_in</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,637.124,335.915)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">(invoiced)</text>
+    </g>
+    <g transform="matrix(1,0,0,1,-208.689,443.629)">
+        <rect x="272.71" y="-115.84" width="106.35" height="52.08" style="fill:rgb(212,230,241);stroke:black;stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,74.5294,351.829)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">Purchase</text>
+    </g>
+    <g transform="matrix(1,0,0,1,91.3604,372.829)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">Order</text>
+    </g>
+    <g transform="matrix(1,0,0,1,-478.994,538.621)">
+        <ellipse cx="596.19" cy="-89.8" rx="82.1" ry="36.83" style="fill:rgb(133,193,233);stroke:black;stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,74.1143,446.821)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">qty</text>
+        <g transform="matrix(1,0,0,1,25.205,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_po</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,69.9737,467.821)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">(expected)</text>
+    </g>
+    <g transform="matrix(1,0,0,1,617.235,412.607)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:24px;">(physical)</text>
+    </g>
+    <g transform="matrix(1,0,0,1,610.129,376.478)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">-qty</text>
+        <g transform="matrix(1,0,0,1,31.865,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_hand</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,432.875,360.306)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">+qty</text>
+        <g transform="matrix(1,0,0,1,36.885,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_hand</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,48.3604,335.815)">
+        <rect x="4.41" y="-200.84" width="128.85" height="52.08" style="fill:rgb(250,219,216);stroke:black;stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,65.462,159.015)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">W<tspan x="18.525px " y="0px ">o</tspan></text>
+        <g transform="matrix(1,0,0,1,30,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">rk Order</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,63.8604,180.015)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">(production)</text>
+    </g>
+    <g transform="matrix(1,0,0,1,-207.334,444.363)">
+        <ellipse cx="325.88" cy="-174.8" rx="105.96" ry="36.83" style="fill:rgb(241,148,138);stroke:black;stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,72.4542,264.45)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">qty</text>
+        <g transform="matrix(1,0,0,1,25.205,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_wo</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,53.2989,288.563)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">(in production)</text>
+    </g>
+    <g transform="matrix(1.5736,0,0,0.642697,-204.536,149.883)">
+        <rect x="395.784" y="420.39" width="155.977" height="80.978" style="fill:rgb(15,196,91);"/>
+    </g>
+    <g transform="matrix(1.5736,0,0,0.930102,-204.845,80.9196)">
+        <rect x="395.784" y="420.39" width="155.977" height="80.978" style="fill:rgb(98,187,135);"/>
+    </g>
+    <g transform="matrix(1,0,0,1.15503,-237.826,572.852)">
+        <rect x="534.76" y="-200.84" width="122.85" height="52.08" style="fill:rgb(60,166,236);stroke:rgb(130,224,170);stroke-width:1px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,323.229,361.543)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">Receipt</text>
+    </g>
+    <g transform="matrix(1,0,0,1,435.093,517.189)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">qty.<tspan x="32.236px " y="0px ">a</tspan>vailable =</text>
+    </g>
+    <g transform="matrix(1,0,0,1,462.59,538.361)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">on_hand - allocated</text>
+    </g>
+    <g transform="matrix(1,0,0,1,451.465,456.682)">
+        <g transform="matrix(30,0,0,30,162.935,0)">
+        </g>
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:30px;">qty<tspan x="37.808px 46.143px " y="0px 0px ">.o</tspan>n_hand</text>
+    </g>
+    <g transform="matrix(1,0,0,1,435.093,496.367)">
+        <g transform="matrix(20,0,0,20,213.066,0)">
+        </g>
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">qty<tspan x="25.205px 30.762px " y="0px 0px ">.a</tspan>llocated  (reserved)</text>
+    </g>
+    <g transform="matrix(1,0,0,1,-259.426,1.48407)">
+        <path d="M671.692,130.82C682.357,131.638 828.803,129.442 866.382,129.442" style="fill:rgb(215,189,226);"/>
+    </g>
+    <g transform="matrix(1,0,0,1,-1.24334,-0.37544)">
+        <path d="M596.179,125.341L608.199,131.302L596.219,137.341C599.209,134.331 599.189,128.331 596.179,125.341Z" style="fill:rgb(175,41,119);"/>
+        <path d="M413.509,132.679C423.414,133.439 550.444,131.599 598.599,131.333" style="fill:none;stroke:rgb(175,41,119);stroke-width:2px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,-239.51,73.156)">
+        <path d="M671.692,130.82C682.357,131.638 791.73,147.578 829.309,147.578" style="fill:rgb(215,189,226);"/>
+    </g>
+    <g transform="matrix(1,0,0,1,-1.24334,-0.37544)">
+        <path d="M579.207,214.791L591.043,221.109L578.887,226.787C581.966,223.868 582.126,217.87 579.207,214.791Z" style="fill:rgb(191,157,21);"/>
+        <path d="M433.425,204.351C443.291,205.108 537.61,218.803 581.446,220.853" style="fill:none;stroke:rgb(191,157,21);stroke-width:2px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+    </g>
+    <g transform="matrix(0.999996,0,0,0.999999,-1.2451,-0.375415)">
+        <path d="M443.744,197.333L431.009,193.112L442.026,185.456C439.487,188.855 440.345,194.793 443.744,197.333Z" style="fill:rgb(191,157,21);"/>
+        <path d="M612.46,141.328C616.345,141.558 603.519,144.533 583.237,151.288C545.543,163.843 481.048,184.654 442.829,191.341C442.045,191.479 441.271,191.611 440.51,191.738" style="fill:none;stroke:rgb(191,157,21);stroke-width:2px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,455.383,201.909)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">+qty</text>
+        <g transform="matrix(1,0,0,1,36.885,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_so</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,455.451,267.457)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">-qty</text>
+        <g transform="matrix(1,0,0,1,31.865,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_so</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,-1.244,-0.37544)">
+        <path d="M594.801,312.532L606.433,319.218L594.105,324.512C597.274,321.691 597.622,315.701 594.801,312.532Z" style="fill:rgb(175,41,62);"/>
+        <path d="M418.905,294.547C428.611,295.269 545.868,314.838 596.849,318.661" style="fill:none;stroke:rgb(175,41,62);stroke-width:2px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,-1.24346,-0.375456)">
+        <path d="M288.256,345.185L297.917,354.495L284.673,356.638C288.432,354.671 290.224,348.944 288.256,345.185Z" style="fill:rgb(41,175,97);"/>
+        <path d="M197.701,295.15C202.646,296.807 259.822,339.661 288.755,351.628" style="fill:none;stroke:rgb(41,175,97);stroke-width:2px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,-1.24325,-0.37584)">
+        <path d="M282.652,377.873L295.401,382.05L284.41,389.744C286.938,386.336 286.059,380.401 282.652,377.873Z" style="fill:rgb(41,175,97);"/>
+        <path d="M201.102,447.543C206.016,449.19 257.864,393.536 285.905,383.457" style="fill:none;stroke:rgb(41,175,97);stroke-width:2px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+    </g>
+    <g transform="matrix(0.999999,0,0,1,-1.24345,-0.375318)">
+        <path d="M124.718,221.719L118.405,233.558L112.722,221.404C115.643,224.482 121.64,224.639 124.718,221.719Z" style="fill:rgb(219,55,40);"/>
+        <path d="M117.134,187.623C117.199,194.524 117.942,198.939 118.37,208.37C118.579,212.978 118.714,218.104 118.657,223.961" style="fill:none;stroke:rgb(219,55,40);stroke-width:2px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+    </g>
+    <g transform="matrix(0.999999,0,0,1,-1.24278,-0.375554)">
+        <path d="M124.794,400.605L118.481,412.443L112.798,400.29C115.718,403.367 121.716,403.525 124.794,400.605Z" style="fill:rgb(49,152,217);"/>
+        <path d="M118.204,381.012C118.27,387.912 118.017,377.825 118.446,387.255C118.655,391.863 118.789,396.99 118.733,402.846" style="fill:none;stroke:rgb(49,152,217);stroke-width:2px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,-1.2433,-0.37544)">
+        <path d="M571.985,412.448L561.73,421.1L560.962,407.705C562.532,411.647 568.043,414.018 571.985,412.448Z" style="fill:rgb(175,41,62);"/>
+        <path d="M625.041,342.581C634.299,343.27 585.06,372.999 565.525,412.281" style="fill:none;stroke:rgb(175,41,62);stroke-width:2px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+        <g transform="matrix(-1.14022,0,0,0.681189,1135.13,139.54)">
+            <g transform="matrix(-0.877025,0,0,1.46802,994.45,-204.297)">
+                <path d="M490.975,407.551L489.068,420.006L480.248,411.008L490.975,407.551Z" style="fill:rgb(15,196,91);"/>
+                <path d="M421.206,372.527C412.052,372.934 468.956,368.705 486.302,411.425" style="fill:none;stroke:rgb(15,196,91);stroke-width:1.88px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+            </g>
+        </g>
+    </g>
+    <g transform="matrix(0.999996,0,0,0.999999,-1.24561,-0.375763)">
+        <path d="M429.223,287.528L416.488,283.307L427.506,275.651C424.966,279.05 425.825,284.988 429.223,287.528Z" style="fill:rgb(175,41,62);"/>
+        <path d="M593.885,231.903C597.769,232.133 588.998,234.728 568.716,241.483C531.022,254.038 466.527,274.849 428.309,281.537C427.524,281.674 426.751,281.806 425.989,281.933" style="fill:none;stroke:rgb(175,41,62);stroke-width:2px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,455.383,294.456)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">+qty</text>
+        <g transform="matrix(1,0,0,1,36.885,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_in</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,279.66,428.145)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">-qty<tspan x="31.865px 37.422px " y="0px 0px ">.o</tspan>n_po</text>
+    </g>
+    <g transform="matrix(1,0,0,1,275.433,447.313)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">+qty<tspan x="36.885px 42.441px " y="0px 0px ">.o</tspan>n_hand</text>
+    </g>
+    <g transform="matrix(1,0,0,1,179.041,314.071)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">-qty</text>
+        <g transform="matrix(1,0,0,1,31.865,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_wo</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,178.973,341.069)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">+qty</text>
+        <g transform="matrix(1,0,0,1,36.885,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_hand</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,126.559,215.757)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">+qty</text>
+        <g transform="matrix(1,0,0,1,36.885,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_wo</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,123.449,400.206)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">+qty</text>
+        <g transform="matrix(1,0,0,1,36.885,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_po</text>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,321.885,384.894)">
+        <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">qty</text>
+        <g transform="matrix(1,0,0,1,25.205,0)">
+            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:20px;">.on_r</text>
+        </g>
+    </g>
+</svg>
